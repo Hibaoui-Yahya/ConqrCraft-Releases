@@ -23,3 +23,4 @@ Public keys: signing `728db2cbb319bcbf8f09fc09af893d7cc02c86a9e281184210d4d393c7
 ## Installers
 
 Test builds are published as pre-releases first and promoted to stable only after they pass real installs.
+macOS testers: [MAC-PREVIEW.md](MAC-PREVIEW.md) says how to install and what to send back.
