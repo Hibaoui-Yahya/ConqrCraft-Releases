@@ -1,0 +1,231 @@
+{
+  "format": 1,
+  "serial": 2,
+  "published": "2026-11-27",
+  "tools": {
+    "claude-code": {
+      "minimum": "2.1.329",
+      "tested": [
+        "2.1.329"
+      ],
+      "recommended": "2.1.329",
+      "blocked": [],
+      "guide": "https://docs.claude.com/en/docs/claude-code/setup",
+      "install": [
+        {
+          "os": "windows",
+          "program": "winget",
+          "args": [
+            "install",
+            "--id",
+            "Anthropic.ClaudeCode",
+            "--exact",
+            "--scope",
+            "user",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements",
+            "--disable-interactivity"
+          ]
+        },
+        {
+          "os": "macos",
+          "program": "brew",
+          "args": [
+            "install",
+            "--cask",
+            "claude-code"
+          ]
+        },
+        {
+          "os": "linux",
+          "program": "brew",
+          "args": [
+            "install",
+            "--cask",
+            "claude-code"
+          ]
+        }
+      ],
+      "update": [
+        {
+          "method": "native",
+          "program": "tool",
+          "args": [
+            "install",
+            "{version}"
+          ],
+          "pins": true
+        },
+        {
+          "method": "npm",
+          "program": "npm",
+          "args": [
+            "install",
+            "--global",
+            "@anthropic-ai/claude-code@{version}"
+          ],
+          "pins": true
+        },
+        {
+          "method": "winget",
+          "program": "winget",
+          "args": [
+            "install",
+            "--id",
+            "Anthropic.ClaudeCode",
+            "--exact",
+            "--version",
+            "{version}",
+            "--scope",
+            "user",
+            "--silent",
+            "--force",
+            "--accept-package-agreements",
+            "--accept-source-agreements",
+            "--disable-interactivity"
+          ],
+          "pins": true
+        },
+        {
+          "method": "homebrew",
+          "program": "brew",
+          "args": [
+            "upgrade",
+            "--cask",
+            "claude-code"
+          ]
+        },
+        {
+          "method": "other",
+          "program": "tool",
+          "args": [
+            "update"
+          ]
+        }
+      ],
+      "manual": {
+        "macos": "curl -fsSL https://claude.ai/install.sh | bash",
+        "linux": "curl -fsSL https://claude.ai/install.sh | bash",
+        "windows": "irm https://claude.ai/install.ps1 | iex"
+      }
+    },
+    "codex": {
+      "minimum": "0.162.1",
+      "tested": [
+        "0.162.1"
+      ],
+      "recommended": "0.162.1",
+      "blocked": [],
+      "guide": "https://developers.openai.com/codex/cli",
+      "install": [
+        {
+          "os": "windows",
+          "program": "winget",
+          "args": [
+            "install",
+            "--id",
+            "OpenAI.Codex",
+            "--exact",
+            "--scope",
+            "user",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements",
+            "--disable-interactivity"
+          ]
+        },
+        {
+          "os": "macos",
+          "program": "brew",
+          "args": [
+            "install",
+            "--cask",
+            "codex"
+          ]
+        },
+        {
+          "os": "linux",
+          "program": "brew",
+          "args": [
+            "install",
+            "--cask",
+            "codex"
+          ]
+        }
+      ],
+      "update": [
+        {
+          "method": "npm",
+          "program": "npm",
+          "args": [
+            "install",
+            "--global",
+            "@openai/codex@{version}"
+          ],
+          "pins": true
+        },
+        {
+          "method": "winget",
+          "program": "winget",
+          "args": [
+            "install",
+            "--id",
+            "OpenAI.Codex",
+            "--exact",
+            "--version",
+            "{version}",
+            "--scope",
+            "user",
+            "--silent",
+            "--force",
+            "--accept-package-agreements",
+            "--accept-source-agreements",
+            "--disable-interactivity"
+          ],
+          "pins": true
+        },
+        {
+          "method": "homebrew",
+          "program": "brew",
+          "args": [
+            "upgrade",
+            "--cask",
+            "codex"
+          ]
+        },
+        {
+          "method": "native",
+          "program": "tool",
+          "args": [
+            "update"
+          ]
+        },
+        {
+          "method": "other",
+          "program": "tool",
+          "args": [
+            "update"
+          ]
+        }
+      ],
+      "manual": {
+        "macos": "brew install --cask codex",
+        "linux": "npm install --global @openai/codex",
+        "windows": "winget install --id OpenAI.Codex --exact"
+      }
+    },
+    "node": {
+      "minimum": "16.0.0",
+      "tested": [],
+      "guide": "https://nodejs.org/en/download",
+      "install": [],
+      "update": [],
+      "manual": {
+        "macos": "brew install node",
+        "windows": "winget install --id OpenJS.NodeJS.LTS --exact"
+      }
+    }
+  },
+  "expires": "2027-02-25"
+}
